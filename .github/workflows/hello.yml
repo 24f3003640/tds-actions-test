@@ -1,0 +1,20 @@
+name: Hello World Action
+
+# WHEN should this robot run?
+on:
+  push:                  # Run whenever you push new code
+  workflow_dispatch:     # Also allow manual triggering from the GitHub UI
+
+# WHAT should the robot do?
+jobs:
+  greet:
+    runs-on: ubuntu-latest   # Use a Linux computer in the cloud
+
+    steps:
+      # Step 1: The grader checks for your email in a step name - THIS IS REQUIRED
+      - name: 24f3003640@ds.study.iitm.ac.in
+        run: echo "Hello from the TDS assignment!"
+
+      # Step 2: A normal step to prove the action works
+      - name: Print the date
+        run: date
